@@ -8,13 +8,13 @@ the one file not listed (it cannot hash itself).
 | File | Bytes | sha256 | What it is |
 |---|---:|---|---|
 | `ACCEPTANCE-CHECKLIST.md` | 4659 | `4b7f32338279eb73f38ac1240094be6770725c7e30be8692ee80b36cb6cad836` | Panel-by-panel acceptance checklist (canonical verbatim + marked v1.0.0 additions) |
-| `BUILD-PROMPT.md` | 22782 | `fad923de586af032ca9ed5de04acabfaf01262003b79e6830af90e21ad0acb9a` | The parameterized build prompt — parameters table with exact MCP source tools, build steps, verification |
+| `BUILD-PROMPT.md` | 23084 | `e6aad59790e514296cd338629169fb2fb97e848a149ac7f9d85c1deb61dc166f` | The parameterized build prompt — parameters table with exact MCP source tools, build steps, verification |
 | `DEPENDENCY-MAP.md` | 3688 | `9c036213e432605672953e7e00aeb9a73f07965f2760a0d9f7bc2c75bcd2a0bf` | Dependencies by slug with honest statuses — what must exist before Mission Control works |
 | `EXECUTOR.md` | 3604 | `3dbf8f8666a74e0cf4c64860b3ba91ac3dbc6311b4a4516bb7924eba82e8b3df` | The dispatch relay definition, verbatim — there is no cron for this Space |
 | `KEYS.md` | 3169 | `e0d6332959f8315e3d8f48e46dfaf0c2d1c9cc33b6524021754646eaeea768d6` | Keys checklist — names + get-your-own steps only; no key values |
 | `MANIFEST.json` | 7570 | `a9186832c5ae04011fddcfa32cc06aae6d2a3de5e9227322e93592190efc8528` | The Space's stored replication manifest (saved into the built Space's settings; the ⧉ Replicate panel renders from it) |
 | `NEW-MUSE-DIRECTION-v2.md` | 7427 | `513fdbc257f151b1d7ab557deb99055288fa4c0b57f484a97713915194fd8bd0` | Front-door direction for a receiving Muse — canonical-build ruling, build order, stop-don't-improvise rules |
-| `README.md` | 7493 | `64edc3c9d5430ade12491070e36d4e611273f6c490bdddcb155ba36f5398c310` | Kit front door — publisher, private access model, the gate, read order, provenance |
+| `README.md` | 7520 | `c9a4e99d7cbb9f2e58e6b4ab0fde03de73daa2b64cabbd71da854e034cc2f471` | Kit front door — publisher, private access model, the gate, read order, provenance |
 | `SCHEMA.md` | 4502 | `a49c456a2b1a0c067e04869fa6f30817a2d258a0188142add6c7820513043347` | submissions table + settings/replication pair + full published-action contract and lane mapping |
 | `SPEC.md` | 24771 | `087b95be976479fdc132d271e3b0b1b98968f0be485bfe337da5afcdafa2904f` | Canonical build spec — Part I: MCP data-source rule + Affiliate Manager view; Part II: exact spec (verbatim, audited 2026-11-25) |
 | `VERSION` | 6 | `59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03` | Kit version (semver) — 1.0.0 |

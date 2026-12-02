@@ -113,8 +113,8 @@ Manager view note (2026-12-02).
 2. **Kit v1.0.0 additions (Dave, 2026-12-02):** SPEC.md Part I (MCP
    data-source rule; Affiliate Manager as a first-class view),
    BUILD-PROMPT.md (parameters table, Step 4B Affiliate Manager,
-   Step 5 item 5 MCP re-read), and the marked additions at the end of
-   ACCEPTANCE-CHECKLIST.md.
+   Step 5 item 5 MCP re-read, Step 5 item 6 finish gate), and the
+   marked additions at the end of ACCEPTANCE-CHECKLIST.md.
 3. **Screenshots are absent** (see `screenshots/README.md`) — no
    verified captures of the reference build exist on file, and
    generated or lookalike images are never substituted.
