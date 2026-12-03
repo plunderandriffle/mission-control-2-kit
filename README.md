@@ -66,7 +66,7 @@ access stay checked by the engine server-side.
 | `MANIFEST.md` | This repo's file manifest — every file, sha256, one-line description |
 | `VERSION` | Kit version (semver; releases are git tags with the same version) |
 | `scaffold/` | `AGENT-SCAFFOLD.md` (the Day-1 build), `BOARD-SCAFFOLD.md` + `board.seed.json` (the receipt-ledger board), `DISPATCH-RELAY.md` (the relay pattern summary; `EXECUTOR.md` is the verbatim definition) |
-| `skills/` | Only what THIS Space's build needs (per-Space rule): `SKILLS.md` index + the bundled `plunder-and-riffle` and `replicate-space` skills |
+| `skills/` | The six-skill Mission Control run set (Dave 2026-12-03 — kits are the distribution channel): `SKILLS.md` index + bundled `plunder-and-riffle`, `replicate-space`, `super-muse-onboarding`, `onboarding-helper`, `ninety-nine-nine`, `sitdown-muse-callin` |
 | `screenshots/` | Real captures of the reference build — **honestly absent at v1.0.0**; see `screenshots/README.md` |
 
 ## Canonical rules (never bend these)

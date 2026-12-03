@@ -69,6 +69,22 @@
     {
       "name": "replicate-space",
       "purpose": "The replication method: audit, manifest, kit assembly, and the Replicate Button standard this kit follows."
+    },
+    {
+      "name": "super-muse-onboarding",
+      "purpose": "The full onboarding route run by the member's own Muse: connect, mail decision, the five unlocks, Agent37, Telegram agent, the member's Board, Mission Control + Affiliate Manager, first real work — read-back proof at every stage."
+    },
+    {
+      "name": "onboarding-helper",
+      "purpose": "Prepares the right handover for a new member based on the Space they start with: scoped prompt-only handover for scoped Spaces, Day-0 packet + kit link for full-route Spaces."
+    },
+    {
+      "name": "ninety-nine-nine",
+      "purpose": "The 99.9 Framework — certainty before creation for any non-trivial task: homework first, certainty scored across 7 dimensions, one ranked question batch with defaults, verified delivery."
+    },
+    {
+      "name": "sitdown-muse-callin",
+      "purpose": "The Space-demo video format: Joe at the desk, the demo on the TV beside him, Muse calling in on the phone, a guest character closing. The standing format for Space demos and explainers."
     }
   ],
   "skillsSupporting": [
